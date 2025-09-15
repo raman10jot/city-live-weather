@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+
+<body>
+  <div class="card" id="card">
+    <div class="top">
+      <div class="logoicon">
+        <div class="logo">⛅</div>
+        <div>
+          <div class="title">WeatherApp</div>
+          <div class="subtitle">Search any city</div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="search">
+          <input id="input" placeholder="Enter city name" />
+          <button class="searchBtn" id="searchBtn">Search</button>
+        </div>
+        <button class="modeBtn" id="modeBtn" title="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="left">
+        <img class="icon" id="icon" alt="icon" />
+        <div class="city" id="city">-</div>
+        <div class="temp" id="temp">-</div>
+        <div class="desc" id="desc">-</div>
+      </div>
+
+      <div class="grid">
+        <div class="card-item">
+          <div class="i">💧</div>
+          <div>
+            <div class="label">Humidity</div>
+            <div class="value" id="humidity">-</div>
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="i">💨</div>
+          <div>
+            <div class="label">Wind</div>
+            <div class="value" id="wind">-</div>
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="i">🌡</div>
+          <div>
+            <div class="label">Feels</div>
+            <div class="value" id="feels">-</div>
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="i">📊</div>
+          <div>
+            <div class="label">Pressure</div>
+            <div class="value" id="pressure">-</div>
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="i">🌅</div>
+          <div>
+            <div class="label">Sunrise</div>
+            <div class="value" id="sunrise">-</div>
+          </div>
+        </div>
+        <div class="card-item">
+          <div class="i">🌇</div>
+          <div>
+            <div class="label">Sunset</div>
+            <div class="value" id="sunset">-</div>
+          </div>
+        </div>
+        <div class="card-item">
+          <div class="i">❄️</div>
+          <div>
+            <div class="label">Snow(1h)</div>
+            <div class="value" id="snow">-</div>
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="i">⛈️</div>
+          <div>
+            <div class="label">Rain(1h)</div>
+            <div class="value" id="rain">-</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+
+</html>
